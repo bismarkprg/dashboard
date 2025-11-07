@@ -43,7 +43,7 @@ export default function InvestPage() {
             <BarChart className="h-4 w-4 text-muted-foreground" />
           </CardHeader>
           <CardContent>
-            <div className="text-2xl font-bold text-accent-foreground">
+            <div className="text-2xl font-bold text-green-600">
               +{new Intl.NumberFormat("en-US", { style: "currency", currency: "USD" }).format(totalGains)}
             </div>
           </CardContent>
@@ -62,7 +62,7 @@ export default function InvestPage() {
                     <CardContent className="space-y-2">
                         <div>
                             <span className="text-sm text-muted-foreground">APR Estimado: </span>
-                            <span className="font-bold text-accent-foreground">{product.apr.toFixed(1)}%</span>
+                            <span className="font-bold text-green-600">{product.apr.toFixed(1)}%</span>
                         </div>
                          <div>
                             <span className="text-sm text-muted-foreground">Mínimo: </span>
@@ -70,7 +70,7 @@ export default function InvestPage() {
                         </div>
                     </CardContent>
                     <CardFooter>
-                        <Button className="w-full bg-accent text-accent-foreground hover:bg-accent/90">Invertir Ahora</Button>
+                        <Button className="w-full">Invertir Ahora</Button>
                     </CardFooter>
                 </Card>
             ))}
@@ -97,10 +97,10 @@ export default function InvestPage() {
                 <TableRow key={investment.id}>
                   <TableCell className="font-medium">{investment.product}</TableCell>
                   <TableCell>{investment.amountInvested.toLocaleString()} {investment.asset}</TableCell>
-                  <TableCell className="text-accent-foreground">+{investment.interestGenerated.toLocaleString()} {investment.asset}</TableCell>
+                  <TableCell className="text-green-600">+{investment.interestGenerated.toLocaleString()} {investment.asset}</TableCell>
                   <TableCell>{investment.expiryDate}</TableCell>
                   <TableCell>
-                    <Badge className="bg-accent text-accent-foreground">{investment.status}</Badge>
+                    <Badge variant="default" className="bg-green-100 text-green-800">{investment.status}</Badge>
                   </TableCell>
                 </TableRow>
               ))}

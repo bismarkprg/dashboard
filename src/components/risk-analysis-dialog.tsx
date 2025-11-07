@@ -54,7 +54,7 @@ export function RiskAnalysisDialog({ listing }: { listing: P2PListing }) {
   return (
     <Dialog open={open} onOpenChange={setOpen}>
       <DialogTrigger asChild>
-        <Button className="bg-accent text-accent-foreground hover:bg-accent/90" onClick={handleOpen}>
+        <Button onClick={handleOpen}>
             Comprar {listing.asset}
         </Button>
       </DialogTrigger>

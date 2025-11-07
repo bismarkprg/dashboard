@@ -90,7 +90,7 @@ export default function MyListingsPage() {
                  <Textarea placeholder="Ej: Solo usuarios verificados. No acepto capturas de pantalla..." />
               </div>
 
-              <Button className="w-full bg-accent text-accent-foreground hover:bg-accent/90">Publicar Anuncio</Button>
+              <Button className="w-full">Publicar Anuncio</Button>
             </CardContent>
           </Card>
         </div>
@@ -123,7 +123,7 @@ export default function MyListingsPage() {
                       <TableCell>{new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD' }).format(pub.price)}</TableCell>
                       <TableCell>{pub.limits}</TableCell>
                       <TableCell>
-                        <Badge variant={pub.status === 'Activa' ? 'default' : 'secondary'} className={pub.status === 'Activa' ? 'bg-accent text-accent-foreground' : ''}>{pub.status}</Badge>
+                        <Badge variant={pub.status === 'Activa' ? 'default' : 'secondary'} className={pub.status === 'Activa' ? 'bg-green-100 text-green-800' : ''}>{pub.status}</Badge>
                       </TableCell>
                       <TableCell className="text-right flex gap-1 justify-end">
                         <Button variant="ghost" size="icon" className="h-7 w-7">✏️</Button>
